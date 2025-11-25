@@ -25,7 +25,7 @@ export default function App() {
     <div style={containerStyle}>
       <h1 style={titleStyle}>TP React - State Exercises</h1>
       <p style={{ textAlign: 'center', color: '#7c3aed', fontSize: '1.3rem', marginBottom: '40px' }}>
-        All exercises with beautiful styling
+        All exercises of Lab5
       </p>
 
       <Exo1 />
