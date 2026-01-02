@@ -71,7 +71,7 @@ const Contact: React.FC = () => {
             </a>
             
             <a 
-              href="https://linkedin.com/in/Benzaid-hadil"
+              href="https://www.linkedin.com/in/hadil-benzaid-99585034b/"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-4 group hover:translate-x-2 transition-transform duration-300 animate-fade-in-up-most-delayed"

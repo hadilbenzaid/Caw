@@ -110,7 +110,12 @@ export const PROJECTS: Project[] = [
     title: "Lab7 – Kanban Board (Trello-like)",
     description:
       "The objective of this lab is to build a functional Kanban Board similar to Trello. It allows managing tasks across different statuses such as 'To Do', 'In Progress', and 'Done', while applying core architectural patterns of modern React.",
-    image: "/images/kanban.jpg",
+    image: "/images/Kanban-board.png",
+    gallery: [ 
+    "/images/kanban-view.png",
+    "/images/Kanban-board.png"
+
+    ],
     techStack: ["React", "State Management", "UI Design"],
     githubLink: "https://github.com/hadilbenzaid/Caw.git/tree/kanban-board",
     liveDemo: null,
